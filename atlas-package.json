@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "com.cosmos.kernel.libre",
+  "name": "Linux-Libre",
+  "version": "1.0.0",
+  "kind": "tool",
+  "appDir": "app",
+  "summary": "Linux-Libre: the entirely-free kernel — every proprietary blob removed.",
+  "description": "Linux-Libre: the entirely-free kernel — every proprietary blob removed.",
+  "author": "Cosmos Project",
+  "license": "MIT",
+  "tags": [
+    "kernel",
+    "cli",
+    "tui"
+  ],
+  "entry": "index.html",
+  "provides": [
+    "libre"
+  ]
+}

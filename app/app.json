@@ -1,0 +1,11 @@
+{
+  "id": "com.cosmos.kernel.libre",
+  "name": "Linux-Libre",
+  "version": "1.0.0",
+  "kind": "tool",
+  "entry": "index.html",
+  "permissions": [],
+  "provides": [
+    "libre"
+  ]
+}

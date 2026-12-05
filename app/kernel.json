@@ -1,0 +1,15 @@
+{
+  "kernel": "libre",
+  "label": "Linux-Libre",
+  "upstream": "https://www.fsfla.org/softwares/linux-libre/",
+  "scheduler": "EEVDF (mainline default)",
+  "preempt": "voluntary (defconfig)",
+  "tick": "mainline default",
+  "tcp": "BBR (mainline)",
+  "features": [
+    "fully deblobbed source",
+    "no proprietary firmware or drivers",
+    "FSF-endorsed entirely-free kernel"
+  ],
+  "description": "Linux-Libre: the entirely-free kernel — every proprietary blob removed."
+}
